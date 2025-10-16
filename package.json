@@ -1,5 +1,5 @@
 {
-  "name": "@capacitor-community/contacts",
+  "name": "@west-co/capacitor-contacts",
   "version": "7.0.0",
   "description": "Contacts Plugin for Capacitor",
   "main": "dist/plugin.cjs.js",
@@ -17,10 +17,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/capacitor-community/contacts.git"
+    "url": "git+https://github.com/The-Center-for-Remembering/contacts"
   },
   "bugs": {
-    "url": "https://github.com/capacitor-community/contacts/issues"
+    "url": "https://github.com/The-Center-for-Remembering/contacts/issues"
   },
   "keywords": [
     "capacitor",
